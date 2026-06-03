@@ -1,0 +1,6 @@
+age,sex,race,cancer_type,survival_months
+45,Male,White,Lung,24
+60,Female,Black,Breast,60
+30,Female,Asian,Skin,80
+55,Male,White,Colon,40
+70,Female,Asian,Liver,20
